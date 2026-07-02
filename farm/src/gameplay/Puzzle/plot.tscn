@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cjyqt6lj86ar5"]
+
+[ext_resource type="Script" uid="uid://b6s2jjidq4p84" path="res://plot.gd" id="1_vcmld"]
+[ext_resource type="PackedScene" uid="uid://ck2otgk4skrf6" path="res://src/gameplay/Puzzle/cell.tscn" id="2_2j4go"]
+
+[node name="Plot" type="Node2D" unique_id=1368426409]
+script = ExtResource("1_vcmld")
+width = 3
+height = 1
+
+[node name="CellManager" type="Node2D" parent="." unique_id=146192487]
+
+[node name="Cell" parent="CellManager" unique_id=1804772976 instance=ExtResource("2_2j4go")]
+position = Vector2(16, 16)
+
+[node name="Cell2" parent="CellManager" unique_id=1998770177 instance=ExtResource("2_2j4go")]
+position = Vector2(48, 16)
+fruit_start = 1
+
+[node name="Cell3" parent="CellManager" unique_id=1825966104 instance=ExtResource("2_2j4go")]
+position = Vector2(80, 16)

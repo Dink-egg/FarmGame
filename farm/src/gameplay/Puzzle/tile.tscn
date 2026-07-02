@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cjx2neuncfgo7"]
+
+[ext_resource type="Script" uid="uid://b8u47xrirv8gv" path="res://tile.gd" id="1_vuvc8"]
+[ext_resource type="Texture2D" uid="uid://dwsm11wdmnrrt" path="res://assets/Tile_Right.png" id="2_vuvc8"]
+
+[node name="Tile" type="Node2D" unique_id=1434496674]
+script = ExtResource("1_vuvc8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=752850433]
+texture = ExtResource("2_vuvc8")

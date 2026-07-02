@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ck2otgk4skrf6"]
+
+[ext_resource type="PackedScene" uid="uid://cjx2neuncfgo7" path="res://src/gameplay/Puzzle/tile.tscn" id="1_48ab6"]
+[ext_resource type="Script" uid="uid://c2gi6s7p5bgq8" path="res://src/gameplay/Puzzle/cell.gd" id="1_bxtdr"]
+[ext_resource type="PackedScene" uid="uid://0dfisefga8v1" path="res://src/gameplay/Puzzle/fruit.tscn" id="3_lh1fq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sy2dm"]
+size = Vector2(32, 32)
+
+[node name="Cell" type="Node2D" unique_id=1804772976]
+script = ExtResource("1_bxtdr")
+
+[node name="Tile" parent="." unique_id=1434496674 instance=ExtResource("1_48ab6")]
+
+[node name="ItemHolder" type="Node2D" parent="." unique_id=1731903713]
+
+[node name="Fruit" parent="ItemHolder" unique_id=570431892 instance=ExtResource("3_lh1fq")]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=967928468]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1764960513]
+shape = SubResource("RectangleShape2D_sy2dm")
+
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

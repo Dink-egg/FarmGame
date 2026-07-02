@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://0dfisefga8v1"]
+
+[ext_resource type="Texture2D" uid="uid://cwsvydmkvurn1" path="res://assets/Fruit.png" id="1_c7nsy"]
+[ext_resource type="Script" uid="uid://bne7v8io6sbx2" path="res://src/gameplay/Puzzle/fruit.gd" id="1_sb0dg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sb0dg"]
+atlas = ExtResource("1_c7nsy")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgk70"]
+atlas = ExtResource("1_c7nsy")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sy2dm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sb0dg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgk70")
+}],
+"loop": 2,
+"name": &"Fruit",
+"speed": 0.0
+}]
+
+[node name="Fruit" type="Node2D" unique_id=570431892]
+script = ExtResource("1_sb0dg")
+
+[node name="Image" type="AnimatedSprite2D" parent="." unique_id=1071505893]
+sprite_frames = SubResource("SpriteFrames_sy2dm")
+animation = &"Fruit"

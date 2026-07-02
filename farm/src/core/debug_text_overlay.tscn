@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c2ugd44s7yejp"]
+
+[ext_resource type="Script" uid="uid://d3ifbeeoafnw8" path="res://src/core/debug_text_overlay.gd" id="1_md4by"]
+
+[node name="DebugTextOverlay" type="Control" unique_id=2017888423]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_md4by")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1004586873]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -77.0
+offset_right = 73.0
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1694848832]
+layout_mode = 2
+
+[node name="FpsLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=633110038]
+layout_mode = 2
+text = "fps"
+
+[node name="VersionInfo" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1520826894]
+layout_mode = 2
+text = "Version: "
+
+[node name="DebugInfo" type="Label" parent="MarginContainer/VBoxContainer" unique_id=494725747]
+layout_mode = 2
+text = "rendured"
